@@ -1,0 +1,79 @@
+/* ===== Royal Black Background ===== */
+.stApp {
+  background: radial-gradient(circle at top, #1a1a1d, #0b0b0f, #000000);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  color: #e5e7eb;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: linear-gradient(145deg, #111118, #1c1c24);
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.85);
+}
+
+/* ===== Headings ===== */
+h1, h2, h3 {
+  color: #f8fafc;
+  letter-spacing: 0.6px;
+}
+
+/* ===== Metric Boxes ===== */
+div[data-testid="metric-container"] {
+  background: #121217;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+/* ===== Prediction Box ===== */
+.prediction-box {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #38bdf8;
+  margin-top: 15px;
+}
+
+/* ===== Snowflakes ===== */
+.snowflakes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10px;
+  color: #e5e7eb;
+  font-size: 1.4em;
+  opacity: 0.8;
+  text-shadow: 0 0 6px rgba(255,255,255,0.4);
+  animation: fall linear infinite;
+}
+
+.snowflake:nth-child(1)  { left: 5%;  animation-duration: 12s; }
+.snowflake:nth-child(2)  { left: 15%; animation-duration: 9s; }
+.snowflake:nth-child(3)  { left: 25%; animation-duration: 14s; }
+.snowflake:nth-child(4)  { left: 35%; animation-duration: 10s; }
+.snowflake:nth-child(5)  { left: 45%; animation-duration: 8s; }
+.snowflake:nth-child(6)  { left: 55%; animation-duration: 13s; }
+.snowflake:nth-child(7)  { left: 65%; animation-duration: 11s; }
+.snowflake:nth-child(8)  { left: 75%; animation-duration: 9s; }
+.snowflake:nth-child(9)  { left: 85%; animation-duration: 15s; }
+.snowflake:nth-child(10) { left: 95%; animation-duration: 7s; }
+
+@keyframes fall {
+  0%   { transform: translateY(-10vh); opacity: 0.2; }
+  100% { transform: translateY(100vh); opacity: 0.9; }
+}
